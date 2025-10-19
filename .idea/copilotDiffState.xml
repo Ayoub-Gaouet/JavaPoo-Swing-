@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/src/BorderLayoutWindow.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/BorderLayoutWindow.java" />
+              <option name="updatedContent" value="import javax.swing.*;&#10;import java.awt.*;&#10;&#10;public class BorderLayoutWindow extends JFrame {&#10;    public BorderLayoutWindow() {&#10;        this.setTitle(&quot;Démonstration - Border Layout&quot;);&#10;        this.setSize(400, 300);&#10;        this.setLayout(new BorderLayout(5, 5));&#10;        &#10;        // Ajout de composants dans les 5 zones du BorderLayout&#10;        JButton btnNorth = new JButton(&quot;NORTH&quot;);&#10;        JButton btnSouth = new JButton(&quot;SOUTH&quot;);&#10;        JButton btnEast = new JButton(&quot;EAST&quot;);&#10;        JButton btnWest = new JButton(&quot;WEST&quot;);&#10;        JButton btnCenter = new JButton(&quot;CENTER&quot;);&#10;        &#10;        this.add(btnNorth, BorderLayout.NORTH);&#10;        this.add(btnSouth, BorderLayout.SOUTH);&#10;        this.add(btnEast, BorderLayout.EAST);&#10;        this.add(btnWest, BorderLayout.WEST);&#10;        this.add(btnCenter, BorderLayout.CENTER);&#10;        &#10;        // Ajout d'un bouton fermer dans un panel au sud&#10;        JPanel southPanel = new JPanel();&#10;        JButton btnFermer = new JButton(&quot;Fermer&quot;);&#10;        btnFermer.addActionListener(e -&gt; this.dispose());&#10;        southPanel.add(btnSouth);&#10;        southPanel.add(btnFermer);&#10;        this.add(southPanel, BorderLayout.SOUTH);&#10;        &#10;        this.setLocationRelativeTo(null);&#10;    }&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/FlowLayoutWindow.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/FlowLayoutWindow.java" />
+              <option name="updatedContent" value="import javax.swing.*;&#10;import java.awt.*;&#10;&#10;public class FlowLayoutWindow extends JFrame {&#10;    public FlowLayoutWindow() {&#10;        this.setTitle(&quot;Démonstration - Flow Layout&quot;);&#10;        this.setSize(400, 300);&#10;        this.setLayout(new FlowLayout());&#10;        &#10;        // Ajout de plusieurs boutons pour démonstrer le FlowLayout&#10;        for (int i = 1; i &lt;= 8; i++) {&#10;            JButton btn = new JButton(&quot;Bouton &quot; + i);&#10;            this.add(btn);&#10;        }&#10;        &#10;        JButton btnFermer = new JButton(&quot;Fermer&quot;);&#10;        btnFermer.addActionListener(e -&gt; this.dispose());&#10;        this.add(btnFermer);&#10;        &#10;        this.setLocationRelativeTo(null);&#10;    }&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/GridLayoutWindow.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/GridLayoutWindow.java" />
+              <option name="updatedContent" value="import javax.swing.*;&#10;import java.awt.*;&#10;&#10;public class GridLayoutWindow extends JFrame {&#10;    public GridLayoutWindow() {&#10;        this.setTitle(&quot;Démonstration - Grid Layout&quot;);&#10;        this.setSize(400, 300);&#10;        this.setLayout(new GridLayout(3, 3, 5, 5));&#10;        &#10;        // Ajout de boutons dans une grille 3x3&#10;        for (int i = 1; i &lt;= 8; i++) {&#10;            JButton btn = new JButton(&quot;Bouton &quot; + i);&#10;            this.add(btn);&#10;        }&#10;        &#10;        JButton btnFermer = new JButton(&quot;Fermer&quot;);&#10;        btnFermer.addActionListener(e -&gt; this.dispose());&#10;        this.add(btnFermer);&#10;        &#10;        this.setLocationRelativeTo(null);&#10;    }&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
